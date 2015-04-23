@@ -2,4 +2,4 @@
 
 # 巴菲特传
 
-* [[第一章|https://github.com/addnox/HelloWorld.wiki.git]]
+* [[第一章|https://github.com/addnox/HelloWorld/wiki/Buffett]]
